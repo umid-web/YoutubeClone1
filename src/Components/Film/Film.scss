@@ -1,0 +1,2722 @@
+.Film {
+    width: 100%;
+    padding: 50px 40px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    .Video{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 7.5px;
+
+        button{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #0F0F0F;
+            border: 2px solid #1F1F1F;
+            color: #999999;
+            transition: all 0.25s ease-out;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button:hover{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #E50000;
+            border: 2px solid #FFFFFF;
+            color: #FFFFFF;
+            box-shadow: 0px 0px 50px 0px #E50000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    .Img {
+        width: 100%;
+        background-size: cover;
+        object-fit: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 550px;
+        display: flex;
+        justify-content: center;
+        border-radius: 15px;
+        align-items: end;
+        position: relative;
+        object-fit: cover;
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+            position: absolute;
+            transition: all 0.4s ease-out;
+        }
+
+        .overlay:hover {
+            opacity: 0;
+        }
+
+        .Info {
+            width: 700px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 60px;
+
+            h2 {
+                color: #FFFFFF;
+                text-align: center;
+                z-index: 500;
+            }
+
+            p {
+                color: #FFFFFF;
+                text-align: center;
+                z-index: 500;
+            }
+
+            button {
+                padding: 17px 35px;
+                background-color: #E50000;
+                border-radius: 8px;
+                border: none;
+                color: #FFFFFF;
+                gap: 10px;
+                cursor: pointer;
+                z-index: 500;
+            }
+        }
+    }
+
+    .Actors_Infos {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+
+        .Actors {
+            width: 70%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .Description {
+                width: 100%;
+                display: flex;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                padding: 40px;
+
+                .text {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    align-items: start;
+                    gap: 20px;
+
+                    h3 {
+                        color: #999999;
+                    }
+
+                    p {
+                        color: #FFFFFF;
+                    }
+                }
+            }
+
+            .Actors_boxes {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 40px;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                gap: 20px;
+
+                .Images {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 15px;
+
+                    .Swiper {
+                        display: flex;
+
+                        .SwiperSlide {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            gap: 20px;
+
+                            .Img {
+                                width: 90px;
+                                height: auto;
+
+                                img {
+                                    width: 100%;
+                                    height: 50%;
+                                    border-radius: 12px;
+                                    cursor: pointer;
+                                    transition: all 0.25s ease-out;
+                                    object-fit: cover;
+                                }
+
+                            }
+                        }
+                    }
+
+                }
+
+                .text {
+                    width: 100%;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+
+                    .control_box {
+                        padding: 10px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 10px;
+
+                        button {
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 50%;
+                            background-color: #141414;
+                            border: 2px solid #1F1F1F;
+                            color: #999999;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+
+                        button:hover {
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 50%;
+                            background-color: #E50000;
+                            border: 2px solid #FFFFFF;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+
+                    h3 {
+                        color: #999999;
+                    }
+                }
+            }
+
+            .Comments {
+                width: 100%;
+                padding: 40px;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                // Swiper to'g'ri joylashishi uchun
+                .swiper {
+                    width: 100%;
+                    overflow: hidden;
+                }
+
+                .swiper-slide {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+                .Control_box {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 15px;
+                    margin: 0 auto;
+
+                    .active {
+                        width: 75px;
+                        height: 40px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        border: 2px solid #1F1F1F;
+                        background-color: #141414;
+                        color: #999999;
+                        border-radius: 50%;
+                        cursor: pointer;
+                        transition: all 0.25s ease-out;
+                        margin: 0 15px;
+                    }
+
+                    .active:hover {
+                        border: 2px solid #FFFFFF;
+                        background-color: #E50000;
+                        color: #FFFFFF;
+                        box-shadow: 0px 0px 50px 0px #E50000;
+                    }
+
+                    // Swiper pagination bullets
+                    .custom-pagination {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 8px;
+                    }
+
+                    .div {
+                        width: 15px;
+                        height: 3px;
+                        background-color: #333333;
+                        border-radius: 10px;
+                        transition: all 0.3s ease-in-out;
+                    }
+
+                    .div1 {
+                        width: 20px;
+                        height: 3px;
+                        background-color: #E50000;
+                        border-radius: 10px;
+                    }
+                }
+
+                .text {
+                    width: 100%;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    h3 {
+                        color: #999999;
+                    }
+
+                    button {
+                        padding: 17px 35px;
+                        background-color: #0F0F0F;
+                        border: 2px solid #1F1F1F;
+                        border-radius: 8px;
+                        color: #FFFFFF;
+                        cursor: pointer;
+                        transition: all 0.25s ease-out;
+                    }
+                }
+
+                .Boxes {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    gap: 20px;
+
+                    .box {
+                        width: 350px;
+                        padding: 20px;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 20px;
+                        background-color: #0F0F0F;
+                        border: 2px solid #1F1F1F;
+                        border-radius: 12px;
+
+                        .info_stars {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+
+                            .Infoss {
+                                h3 {
+                                    color: #FFFFFF;
+                                }
+
+                                p {
+                                    color: #999999;
+                                }
+                            }
+
+                            .Stars {
+                                display: flex;
+                                gap: 5px;
+                                align-items: center;
+                                justify-content: space-around;
+                                padding: 10px;
+                                background-color: #141414;
+                                border: 2px solid #1F1F1F;
+                                border-radius: 30px;
+
+                                .fa-solid {
+                                    color: #E50000;
+                                }
+
+                                h4 {
+                                    color: #999999;
+                                    font-weight: 100;
+                                }
+                            }
+                        }
+
+                        .text {
+                            color: #999999;
+                            font-size: 13px;
+                        }
+                    }
+                }
+            }
+
+
+        }
+
+        .Infos {
+            width: 29%;
+            height: auto;
+            background-color: #0F0F0F;
+            border: 2px solid #1F1F1F;
+            border-radius: 12px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+
+            .Director_Compositer {
+                width: 100%;
+                height: auto;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                gap: 20px;
+
+
+                h3 {
+                    color: #999999;
+                }
+
+                .Directors {
+                    width: 100%;
+                    padding: 15px;
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 25px;
+                    border-radius: 8px;
+                    border: 2px solid #1F1F1F;
+                    background-color: #141414;
+                    transition: all 0.25s ease-out;
+                    cursor: pointer;
+
+                    img {
+                        width: 50px;
+                        height: 50px;
+                        border-radius: 8px;
+                        object-fit: cover;
+                    }
+
+                    .text {
+                        h3 {
+                            color: #FFFFFF;
+                            font-weight: 200;
+                        }
+
+                        h4 {
+                            font-weight: 200;
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Compositers {
+                    width: 100%;
+                    padding: 15px;
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 25px;
+                    border-radius: 8px;
+                    border: 2px solid #1F1F1F;
+                    background-color: #141414;
+                    margin-top: 15px;
+                    transition: all 0.25s ease-out;
+                    cursor: pointer;
+
+                    img {
+                        border-radius: 8px;
+                        width: 50px;
+                        height: 50px;
+                        object-fit: cover;
+                    }
+
+                    .text {
+                        h3 {
+                            font-weight: 200;
+                            color: #FFFFFF;
+                        }
+
+                        h4 {
+                            font-weight: 200;
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Compositers:hover {
+                    width: 100%;
+                    padding: 15px;
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 25px;
+                    border-radius: 8px;
+                    border: 2px solid #FFFFFF;
+                    background-color: #E50000;
+                    box-shadow: 0px 0px 50px 0px #E50000;
+
+                    img {
+                        border-radius: 8px;
+                        width: 50px;
+                        height: 50px;
+                    }
+
+                    .text {
+                        h3 {
+                            font-weight: 200;
+                            color: #FFFFFF;
+                        }
+
+                        h4 {
+                            font-weight: 200;
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Directors:hover {
+                    width: 100%;
+                    padding: 15px;
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 25px;
+                    border-radius: 8px;
+                    border: 2px solid #FFFFFF;
+                    background-color: #E50000;
+                    box-shadow: 0px 0px 50px 0px #E50000;
+
+                    img {
+                        border-radius: 8px;
+                        width: 50px;
+                        height: 50px;
+                    }
+
+                    .text {
+                        h3 {
+                            font-weight: 200;
+                            color: #FFFFFF;
+                        }
+
+                        h4 {
+                            font-weight: 200;
+                            color: #999999;
+                        }
+                    }
+                }
+            }
+
+            .TextData {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                h3:first-child {
+                    color: #999999;
+                }
+
+                h3:last-child {
+                    color: #FFFFFF;
+                }
+            }
+
+            .TextLanguage {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                h3 {
+                    color: #999999;
+                }
+
+                .Languages {
+                    width: 100%;
+                    display: flex;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+                    h5 {
+                        padding: 15px;
+                        background-color: #0F0F0F;
+                        border: 1px solid #1F1F1F;
+                        border-radius: 8px;
+                        color: #FFFFFF;
+                        cursor: pointer;
+                        transition: all 0.15s ease-out;
+                    }
+
+                    h5:hover {
+                        padding: 15px;
+                        background-color: #E50000;
+                        border: 1px solid #FFFFFF;
+                        border-radius: 8px;
+                        color: #FFFFFF;
+                        cursor: pointer;
+                        box-shadow: 0px 0px 50px 0px #E50000;
+                    }
+                }
+            }
+
+            .TextRating {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                h3 {
+                    color: #999999;
+                }
+
+                .Boxes {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 20px;
+
+                    .box {
+                        width: 50%;
+                        display: flex;
+                        align-items: start;
+                        background-color: #0F0F0F;
+                        border: 2px solid #1F1F1F;
+                        padding: 20px;
+                        flex-direction: column;
+                        gap: 20px;
+                        border-radius: 12px;
+                        cursor: pointer;
+                        transition: all 0.25s ease-out;
+
+                        .Stars {
+                            width: 100%;
+                            display: flex;
+                            justify-content: space-around;
+                            align-items: center;
+                        }
+
+                        h2 {
+                            color: #FFFFFF;
+                            font-size: 15px;
+                        }
+
+                        h4 {
+                            color: #999999;
+                            font-weight: 100;
+                            margin-left: 5px;
+                        }
+
+                        .fa-solid {
+                            color: #E50000;
+                        }
+                    }
+                }
+            }
+
+            .TextGernes {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                h3 {
+                    color: #999999;
+                }
+
+                .Gernes {
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 10px;
+
+                    h5 {
+                        padding: 15px;
+                        background-color: #0F0F0F;
+                        border: 1px solid #1F1F1F;
+                        border-radius: 8px;
+                        color: #FFFFFF;
+                        cursor: pointer;
+                        transition: all 0.15s ease-out;
+                    }
+
+                    h5:hover {
+                        padding: 15px;
+                        background-color: #E50000;
+                        border: 1px solid #FFFFFF;
+                        border-radius: 8px;
+                        color: #FFFFFF;
+                        cursor: pointer;
+                        box-shadow: 0px 0px 50px 0px #E50000;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+@media screen and (max-width: 520px) {
+    .Film {
+        width: 100%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .Img {
+            width: 100%;
+            background-image: url(images/Film.png);
+            background-size: cover;
+            object-fit: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            border-radius: 15px;
+            align-items: end;
+            position: relative;
+
+            .overlay {
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+                border-radius: 15px;
+                display: flex;
+                justify-content: center;
+                align-items: end;
+                position: absolute;
+                transition: all 0.4s ease-out;
+            }
+
+            .overlay:hover {
+                opacity: 0;
+            }
+
+            .Info {
+                width: 700px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                margin: 20px 20px 70px 20px;
+
+                h2 {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 20px;
+                }
+
+                p {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 12px;
+                }
+
+                button {
+                    padding: 12px 20px;
+                    background-color: #E50000;
+                    border-radius: 8px;
+                    border: none;
+                    color: #FFFFFF;
+                    gap: 10px;
+                    cursor: pointer;
+                    z-index: 500;
+                }
+            }
+        }
+
+        .Actors_Infos {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            .Actors {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .Description {
+                    width: 100%;
+                    display: flex;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    padding: 20px;
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+                        align-items: start;
+                        gap: 20px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        p {
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+
+                .Actors_boxes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    gap: 20px;
+                    flex-wrap: wrap;
+
+                    .Images {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 15px;
+                        flex-wrap: wrap;
+
+                        img {
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            object-fit: cover;
+                        }
+
+                        img:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+
+                        h3 {
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Comments {
+                    width: 100%;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    // Swiper to'g'ri joylashishi uchun
+                    .swiper {
+                        width: 100%;
+                        overflow: hidden;
+                    }
+
+                    .swiper-slide {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .Control_box {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 1px;
+                        margin: 0 auto;
+
+                        .active {
+                            width: 90px;
+                            height: 40px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            border: 2px solid #1F1F1F;
+                            background-color: #141414;
+                            color: #999999;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            margin: 0 15px;
+                        }
+
+                        .active:hover {
+                            border: 2px solid #FFFFFF;
+                            background-color: #E50000;
+                            color: #FFFFFF;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+
+                        // Swiper pagination bullets
+                        .custom-pagination {
+                            width: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 8px;
+                        }
+
+                        .div {
+                            width: 15px;
+                            height: 3px;
+                            background-color: #333333;
+                            border-radius: 10px;
+                            transition: all 0.3s ease-in-out;
+                        }
+
+                        .div1 {
+                            width: 20px;
+                            height: 3px;
+                            background-color: #E50000;
+                            border-radius: 10px;
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: start;
+                        gap: 10px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        button {
+                            padding: 12px 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        overflow: hidden;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        position: relative;
+                        gap: 60px;
+
+                        .box {
+                            width: 100%;
+                            padding: 10px;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 12px;
+                            margin: 0 auto;
+
+                            .info_stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: center;
+                                flex-direction: column;
+                                align-items: start;
+                                gap: 10px;
+
+                                .Infoss {
+                                    h3 {
+                                        color: #FFFFFF;
+                                    }
+
+                                    p {
+                                        color: #999999;
+                                    }
+                                }
+
+                                .Stars {
+                                    display: flex;
+                                    gap: 5px;
+                                    align-items: center;
+                                    justify-content: space-around;
+                                    padding: 10px;
+                                    background-color: #141414;
+                                    border: 2px solid #1F1F1F;
+                                    border-radius: 30px;
+
+                                    .fa-solid {
+                                        color: #E50000;
+                                    }
+
+                                    h4 {
+                                        color: #999999;
+                                        font-weight: 100;
+                                    }
+                                }
+                            }
+
+                            .text {
+                                color: #999999;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+
+            }
+
+            .Infos {
+                width: 100%;
+                height: auto;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+
+
+                .TextData {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3:first-child {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    h3:last-child {
+                        color: #FFFFFF;
+                        font-size: 17px;
+                    }
+                }
+
+                .TextLanguage {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Languages {
+                        width: 100%;
+                        display: flex;
+                        gap: 10px;
+                        flex-wrap: wrap;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+
+                .TextRating {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        flex-direction: column;
+                        gap: 10px;
+
+                        .box {
+                            width: 100%;
+                            display: flex;
+                            align-items: start;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            padding: 10px;
+                            flex-direction: column;
+                            gap: 10px;
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+
+                            .Stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: start;
+                                gap: 5px;
+                                align-items: center;
+
+                            }
+
+                            h2 {
+                                color: #FFFFFF;
+                                font-size: 13px;
+                            }
+
+                            h4 {
+                                color: #999999;
+                                font-weight: 100;
+                                margin-left: 5px;
+                            }
+
+                            .fa-solid {
+                                color: #E50000;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+                .TextGernes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Gernes {
+                        width: 100%;
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (min-width: 520px) and (max-width:769px) {
+    .Film {
+        width: 100%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .Img {
+            width: 100%;
+            background-image: url(images/Film.png);
+            background-size: cover;
+            object-fit: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            border-radius: 15px;
+            align-items: end;
+            position: relative;
+
+            .overlay {
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+                border-radius: 15px;
+                display: flex;
+                justify-content: center;
+                align-items: end;
+                position: absolute;
+                transition: all 0.4s ease-out;
+            }
+
+            .overlay:hover {
+                opacity: 0;
+            }
+
+            .Info {
+                width: 700px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                margin: 20px 20px 70px 20px;
+
+                h2 {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 20px;
+                }
+
+                p {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 12px;
+                }
+
+                button {
+                    padding: 12px 20px;
+                    background-color: #E50000;
+                    border-radius: 8px;
+                    border: none;
+                    color: #FFFFFF;
+                    gap: 10px;
+                    cursor: pointer;
+                    z-index: 500;
+                }
+            }
+        }
+
+        .Actors_Infos {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            .Actors {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .Description {
+                    width: 100%;
+                    display: flex;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    padding: 20px;
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+                        align-items: start;
+                        gap: 20px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        p {
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+
+                .Actors_boxes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    gap: 20px;
+                    flex-wrap: wrap;
+
+                    .Images {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 15px;
+                        flex-wrap: wrap;
+
+                        img {
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            object-fit: cover;
+                        }
+
+                        img:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+
+                        h3 {
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Comments {
+                    width: 100%;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    // Swiper to'g'ri joylashishi uchun
+                    .swiper {
+                        width: 100%;
+                        overflow: hidden;
+                    }
+
+                    .swiper-slide {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .Control_box {
+                        width: 60%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        padding: 1px;
+                        margin: 0 auto;
+
+                        .active {
+                            width: 80px;
+                            height: 40px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            border: 2px solid #1F1F1F;
+                            background-color: #141414;
+                            color: #999999;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+
+                        .active:hover {
+                            border: 2px solid #FFFFFF;
+                            background-color: #E50000;
+                            color: #FFFFFF;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+
+                        // Swiper pagination bullets
+                        .custom-pagination {
+                            width: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 8px;
+                        }
+
+                        .div {
+                            width: 15px;
+                            height: 3px;
+                            background-color: #333333;
+                            border-radius: 10px;
+                            transition: all 0.3s ease-in-out;
+                        }
+
+                        .div1 {
+                            width: 20px;
+                            height: 3px;
+                            background-color: #E50000;
+                            border-radius: 10px;
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: start;
+                        gap: 10px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        button {
+                            padding: 12px 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        overflow: hidden;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        position: relative;
+                        gap: 60px;
+
+                        .box {
+                            width: 100%;
+                            padding: 10px;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 12px;
+                            margin: 0 auto;
+
+                            .info_stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: center;
+                                flex-direction: column;
+                                align-items: start;
+                                gap: 10px;
+
+                                .Infoss {
+                                    h3 {
+                                        color: #FFFFFF;
+                                    }
+
+                                    p {
+                                        color: #999999;
+                                    }
+                                }
+
+                                .Stars {
+                                    display: flex;
+                                    gap: 5px;
+                                    align-items: center;
+                                    justify-content: space-around;
+                                    padding: 10px;
+                                    background-color: #141414;
+                                    border: 2px solid #1F1F1F;
+                                    border-radius: 30px;
+
+                                    .fa-solid {
+                                        color: #E50000;
+                                    }
+
+                                    h4 {
+                                        color: #999999;
+                                        font-weight: 100;
+                                    }
+                                }
+                            }
+
+                            .text {
+                                color: #999999;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+
+            }
+
+            .Infos {
+                width: 100%;
+                height: auto;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+
+
+                .TextData {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3:first-child {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    h3:last-child {
+                        color: #FFFFFF;
+                        font-size: 17px;
+                    }
+                }
+
+                .TextLanguage {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Languages {
+                        width: 100%;
+                        display: flex;
+                        gap: 10px;
+                        flex-wrap: wrap;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+
+                .TextRating {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        flex-direction: column;
+                        gap: 10px;
+
+                        .box {
+                            width: 100%;
+                            display: flex;
+                            align-items: start;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            padding: 10px;
+                            flex-direction: column;
+                            gap: 10px;
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+
+                            .Stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: start;
+                                gap: 5px;
+                                align-items: center;
+
+                            }
+
+                            h2 {
+                                color: #FFFFFF;
+                                font-size: 13px;
+                            }
+
+                            h4 {
+                                color: #999999;
+                                font-weight: 100;
+                                margin-left: 5px;
+                            }
+
+                            .fa-solid {
+                                color: #E50000;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+                .TextGernes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Gernes {
+                        width: 100%;
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (min-width: 769px) and (max-width:990px) {
+    .Film {
+        width: 100%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .Img {
+            width: 100%;
+            background-image: url(images/Film.png);
+            background-size: cover;
+            object-fit: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            border-radius: 15px;
+            align-items: end;
+            position: relative;
+
+            .overlay {
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+                border-radius: 15px;
+                display: flex;
+                justify-content: center;
+                align-items: end;
+                position: absolute;
+                transition: all 0.4s ease-out;
+            }
+
+            .overlay:hover {
+                opacity: 0;
+            }
+
+            .Info {
+                width: 700px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                margin: 20px 20px 70px 20px;
+
+                h2 {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 20px;
+                }
+
+                p {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 12px;
+                }
+
+                button {
+                    padding: 12px 20px;
+                    background-color: #E50000;
+                    border-radius: 8px;
+                    border: none;
+                    color: #FFFFFF;
+                    gap: 10px;
+                    cursor: pointer;
+                    z-index: 500;
+                }
+            }
+        }
+
+        .Actors_Infos {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            gap: 20px;
+
+            .Actors {
+                width: 69%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .Description {
+                    width: 100%;
+                    display: flex;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    padding: 20px;
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+                        align-items: start;
+                        gap: 20px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        p {
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+
+                .Actors_boxes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    gap: 20px;
+                    flex-wrap: wrap;
+
+                    .Images {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 15px;
+                        flex-wrap: wrap;
+
+                        img {
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            object-fit: cover;
+                        }
+
+                        img:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+
+                        h3 {
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Comments {
+                    width: 100%;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    // Swiper to'g'ri joylashishi uchun
+                    .swiper {
+                        width: 100%;
+                        overflow: hidden;
+                    }
+
+                    .swiper-slide {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .Control_box {
+                        width: 50%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 1px;
+                        margin: 0 auto;
+
+                        .active {
+                            width: 85px;
+                            height: 40px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            border: 2px solid #1F1F1F;
+                            background-color: #141414;
+                            color: #999999;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            margin: 0 15px;
+                        }
+
+                        .active:hover {
+                            border: 2px solid #FFFFFF;
+                            background-color: #E50000;
+                            color: #FFFFFF;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+
+                        // Swiper pagination bullets
+                        .custom-pagination {
+                            width: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 8px;
+                        }
+
+                        .div {
+                            width: 15px;
+                            height: 3px;
+                            background-color: #333333;
+                            border-radius: 10px;
+                            transition: all 0.3s ease-in-out;
+                        }
+
+                        .div1 {
+                            width: 20px;
+                            height: 3px;
+                            background-color: #E50000;
+                            border-radius: 10px;
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: start;
+                        gap: 10px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        button {
+                            padding: 12px 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        overflow: hidden;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        position: relative;
+                        gap: 60px;
+
+                        .box {
+                            width: 100%;
+                            padding: 10px;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 12px;
+                            margin: 0 auto;
+
+                            .info_stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: center;
+                                flex-direction: column;
+                                align-items: start;
+                                gap: 10px;
+
+                                .Infoss {
+                                    h3 {
+                                        color: #FFFFFF;
+                                    }
+
+                                    p {
+                                        color: #999999;
+                                    }
+                                }
+
+                                .Stars {
+                                    display: flex;
+                                    gap: 5px;
+                                    align-items: center;
+                                    justify-content: space-around;
+                                    padding: 10px;
+                                    background-color: #141414;
+                                    border: 2px solid #1F1F1F;
+                                    border-radius: 30px;
+
+                                    .fa-solid {
+                                        color: #E50000;
+                                    }
+
+                                    h4 {
+                                        color: #999999;
+                                        font-weight: 100;
+                                    }
+                                }
+                            }
+
+                            .text {
+                                color: #999999;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+
+            }
+
+            .Infos {
+                width: 30%;
+                height: auto;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+
+
+                .TextData {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3:first-child {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    h3:last-child {
+                        color: #FFFFFF;
+                        font-size: 17px;
+                    }
+                }
+
+                .TextLanguage {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Languages {
+                        width: 100%;
+                        display: flex;
+                        gap: 10px;
+                        flex-wrap: wrap;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+
+                .TextRating {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        flex-direction: column;
+                        gap: 10px;
+
+                        .box {
+                            width: 100%;
+                            display: flex;
+                            align-items: start;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            padding: 10px;
+                            flex-direction: column;
+                            gap: 10px;
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+
+                            .Stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: start;
+                                gap: 5px;
+                                align-items: center;
+
+                            }
+
+                            h2 {
+                                color: #FFFFFF;
+                                font-size: 13px;
+                            }
+
+                            h4 {
+                                color: #999999;
+                                font-weight: 100;
+                                margin-left: 5px;
+                            }
+
+                            .fa-solid {
+                                color: #E50000;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+                .TextGernes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Gernes {
+                        width: 100%;
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (min-width: 990px) and (max-width:1200px) {
+    .Film {
+        width: 100%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .Img {
+            width: 100%;
+            background-image: url(images/Film.png);
+            background-size: cover;
+            object-fit: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            border-radius: 15px;
+            align-items: end;
+            position: relative;
+
+            .overlay {
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+                border-radius: 15px;
+                display: flex;
+                justify-content: center;
+                align-items: end;
+                position: absolute;
+                transition: all 0.4s ease-out;
+            }
+
+            .overlay:hover {
+                opacity: 0;
+            }
+
+            .Info {
+                width: 700px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                margin: 20px 20px 70px 20px;
+
+                h2 {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 20px;
+                }
+
+                p {
+                    color: #FFFFFF;
+                    text-align: center;
+                    z-index: 500;
+                    font-size: 12px;
+                }
+
+                button {
+                    padding: 12px 20px;
+                    background-color: #E50000;
+                    border-radius: 8px;
+                    border: none;
+                    color: #FFFFFF;
+                    gap: 10px;
+                    cursor: pointer;
+                    z-index: 500;
+                }
+            }
+        }
+
+        .Actors_Infos {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            gap: 20px;
+
+            .Actors {
+                width: 69%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                .Description {
+                    width: 100%;
+                    display: flex;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    padding: 20px;
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+                        align-items: start;
+                        gap: 20px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        p {
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+
+                .Actors_boxes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    gap: 20px;
+                    flex-wrap: wrap;
+
+                    .Images {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 15px;
+                        flex-wrap: wrap;
+
+                        img {
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            object-fit: cover;
+                        }
+
+                        img:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+
+                        h3 {
+                            color: #999999;
+                        }
+                    }
+                }
+
+                .Comments {
+                    width: 100%;
+                    padding: 20px;
+                    background-color: #0F0F0F;
+                    border: 2px solid #1F1F1F;
+                    border-radius: 12px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    // Swiper to'g'ri joylashishi uchun
+                    .swiper {
+                        width: 100%;
+                        overflow: hidden;
+                    }
+
+                    .swiper-slide {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+
+                    .Control_box {
+                        width: 35%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 1px;
+                        margin: 0 auto;
+
+                        .active {
+                            width: 85px;
+                            height: 40px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            border: 2px solid #1F1F1F;
+                            background-color: #141414;
+                            color: #999999;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                            margin: 0 15px;
+                        }
+
+                        .active:hover {
+                            border: 2px solid #FFFFFF;
+                            background-color: #E50000;
+                            color: #FFFFFF;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+
+                        // Swiper pagination bullets
+                        .custom-pagination {
+                            width: 100%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 8px;
+                        }
+
+                        .div {
+                            width: 15px;
+                            height: 3px;
+                            background-color: #333333;
+                            border-radius: 10px;
+                            transition: all 0.3s ease-in-out;
+                        }
+
+                        .div1 {
+                            width: 20px;
+                            height: 3px;
+                            background-color: #E50000;
+                            border-radius: 10px;
+                        }
+                    }
+
+                    .text {
+                        width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: start;
+                        gap: 10px;
+
+                        h3 {
+                            color: #999999;
+                        }
+
+                        button {
+                            padding: 12px 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+                        }
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        overflow: hidden;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        position: relative;
+                        gap: 60px;
+
+                        .box {
+                            width: 100%;
+                            padding: 10px;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            gap: 20px;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            border-radius: 12px;
+                            margin: 0 auto;
+
+                            .info_stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: center;
+                                flex-direction: column;
+                                align-items: start;
+                                gap: 10px;
+
+                                .Infoss {
+                                    h3 {
+                                        color: #FFFFFF;
+                                    }
+
+                                    p {
+                                        color: #999999;
+                                    }
+                                }
+
+                                .Stars {
+                                    display: flex;
+                                    gap: 5px;
+                                    align-items: center;
+                                    justify-content: space-around;
+                                    padding: 10px;
+                                    background-color: #141414;
+                                    border: 2px solid #1F1F1F;
+                                    border-radius: 30px;
+
+                                    .fa-solid {
+                                        color: #E50000;
+                                    }
+
+                                    h4 {
+                                        color: #999999;
+                                        font-weight: 100;
+                                    }
+                                }
+                            }
+
+                            .text {
+                                color: #999999;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+
+            }
+
+            .Infos {
+                width: 30%;
+                height: auto;
+                background-color: #0F0F0F;
+                border: 2px solid #1F1F1F;
+                border-radius: 12px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+
+
+                .TextData {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3:first-child {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    h3:last-child {
+                        color: #FFFFFF;
+                        font-size: 17px;
+                    }
+                }
+
+                .TextLanguage {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Languages {
+                        width: 100%;
+                        display: flex;
+                        gap: 10px;
+                        flex-wrap: wrap;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+
+                .TextRating {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Boxes {
+                        width: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        flex-direction: column;
+                        gap: 10px;
+
+                        .box {
+                            width: 100%;
+                            display: flex;
+                            align-items: start;
+                            background-color: #0F0F0F;
+                            border: 2px solid #1F1F1F;
+                            padding: 10px;
+                            flex-direction: column;
+                            gap: 10px;
+                            border-radius: 12px;
+                            cursor: pointer;
+                            transition: all 0.25s ease-out;
+
+                            .Stars {
+                                width: 100%;
+                                display: flex;
+                                justify-content: start;
+                                gap: 5px;
+                                align-items: center;
+
+                            }
+
+                            h2 {
+                                color: #FFFFFF;
+                                font-size: 13px;
+                            }
+
+                            h4 {
+                                color: #999999;
+                                font-weight: 100;
+                                margin-left: 5px;
+                            }
+
+                            .fa-solid {
+                                color: #E50000;
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+                .TextGernes {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    h3 {
+                        color: #999999;
+                        font-size: 15px;
+                    }
+
+                    .Gernes {
+                        width: 100%;
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 10px;
+
+                        h5 {
+                            padding: 10px;
+                            background-color: #0F0F0F;
+                            border: 1px solid #1F1F1F;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            transition: all 0.15s ease-out;
+                            font-size: 13px;
+                        }
+
+                        h5:hover {
+                            padding: 10px;
+                            background-color: #E50000;
+                            border: 1px solid #FFFFFF;
+                            border-radius: 8px;
+                            color: #FFFFFF;
+                            cursor: pointer;
+                            box-shadow: 0px 0px 50px 0px #E50000;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
