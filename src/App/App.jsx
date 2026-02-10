@@ -13,7 +13,7 @@ import Home from "../Pages/Home";
 import Stream from "../Components/Ui/Stream/Stream";
 
 import Movies from "../Pages/Movies";
-import Plan from "../Components/Plan/PLan";
+import Plan from "../Components/Plan/Plan";
 import SupportPage from "../Pages/Support";
 import LogoutPage from "../Pages/Logout";
 import SearchPage from "../Pages/Search";
