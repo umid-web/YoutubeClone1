@@ -2,7 +2,7 @@ import React from "react";
 import Slider from "../../Ui/Slider/Slider";
 import "./Main.scss";
 import Question from "../../Question/Question";
-import Plan from "../../Plan/PLan";
+import Plan from "../../Plan/Plan";
 
 function App() {
 
